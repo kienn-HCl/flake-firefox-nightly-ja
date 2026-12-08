@@ -2,17 +2,17 @@
   "linux-x86_64": {
     "nightly": {
       "version": "164.0a1",
-      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-07-09-52-26-mozilla-central-l10n/firefox-164.0a1.ja.linux-x86_64.tar.xz",
-      "hash": "sha512-iwlJjOAJUx1w8pJ2xUOVtpVfeiuv3aefDqmq4pn22HVI43PT3v0YC5DVDx9jDvO6eUp1bXDu/5zp4WfxSDfZKA==",
-      "date": "2026-12-07T09:52:26Z"
+      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-08-08-48-46-mozilla-central-l10n/firefox-164.0a1.ja.linux-x86_64.tar.xz",
+      "hash": "sha512-WaLE/M/IlcMQOpuxrXOEIbdMk+A+mKhsaX/+AV6v3Pj7BI/xnt3QgCd9AaKICKMiFVK4QFPIbL8scG4UGIHVMg==",
+      "date": "2026-12-08T08:48:46Z"
     }
   },
   "linux-aarch64": {
     "nightly": {
       "version": "164.0a1",
-      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-07-09-52-26-mozilla-central-l10n/firefox-164.0a1.ja.linux-aarch64.tar.xz",
-      "hash": "sha512-Rdn0w7R6L849aB1qBmWbGdkOm08lXMpgDQDQRtwrE1p8RNEnsT/uY8l9T6ibnpmCkyoHUNdxP2zTFSfou6Vl+A==",
-      "date": "2026-12-07T09:52:26Z"
+      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-08-08-48-46-mozilla-central-l10n/firefox-164.0a1.ja.linux-aarch64.tar.xz",
+      "hash": "sha512-JfGBMNl+2m0aO+gtJyN2Y72PDqOO2oKBeC2zEkk+4yPY1MvaH51MWJWAhtMktdK/BAT3KKAzYoEFvNps+nySQQ==",
+      "date": "2026-12-08T08:48:46Z"
     }
   }
 }
